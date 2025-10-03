@@ -1,0 +1,20 @@
+# Đây là file gốc, các quy tắc sẽ áp dụng cho tất cả file con
+root = true
+
+[*]
+# Kiểu thụt đầu dòng (space hoặc tab)
+indent_style = space
+# Kích thước thụt đầu dòng
+indent_size = 2
+# Ký tự kết thúc dòng (lf, crlf, hoặc cr)
+end_of_line = lf
+# Bộ ký tự (utf-8, latin1, ...)
+charset = utf-8
+# Xóa khoảng trắng cuối dòng
+trim_trailing_whitespace = true
+# Thêm một dòng trống ở cuối file
+insert_final_newline = true
+
+[*.md]
+# Riêng file Markdown thì không xóa khoảng trắng cuối dòng
+trim_trailing_whitespace = false
